@@ -13,7 +13,6 @@ export function MobileNav() {
     { path: '/products', icon: Search, label: 'Browse' },
     { path: '/wishlist', icon: Heart, label: 'Wishlist', badge: wishlistItems.length },
     { path: '/cart', icon: ShoppingBag, label: 'Cart', badge: getCartCount() },
-    { path: '/profile', icon: User, label: 'Profile' },
   ];
 
   return (
@@ -31,9 +30,8 @@ export function MobileNav() {
             >
               <div className="relative">
                 <Icon
-                  className={`w-6 h-6 transition-colors ${
-                    isActive ? 'text-primary' : 'text-muted-foreground group-hover:text-foreground'
-                  }`}
+                  className={`w-6 h-6 transition-colors ${isActive ? 'text-primary' : 'text-muted-foreground group-hover:text-foreground'
+                    }`}
                 />
                 {item.badge !== undefined && item.badge > 0 && (
                   <span className="absolute -top-2 -right-2 bg-primary text-primary-foreground text-xs rounded-full w-5 h-5 flex items-center justify-center font-medium">
@@ -42,9 +40,8 @@ export function MobileNav() {
                 )}
               </div>
               <span
-                className={`text-xs mt-1 transition-colors ${
-                  isActive ? 'text-primary font-medium' : 'text-muted-foreground'
-                }`}
+                className={`text-xs mt-1 transition-colors ${isActive ? 'text-primary font-medium' : 'text-muted-foreground'
+                  }`}
               >
                 {item.label}
               </span>

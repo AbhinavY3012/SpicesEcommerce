@@ -4,14 +4,14 @@ export function About() {
   return (
     <div className="min-h-screen bg-background">
       {/* Hero */}
-      <section className="relative overflow-hidden bg-zinc-900 py-20 md:py-32">
-        <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1596434300655-e48d3ff3ecbc?auto=format&fit=crop&q=80&w=2000')] bg-cover bg-center opacity-40 mix-blend-overlay"></div>
-        <div className="absolute inset-0 bg-gradient-to-b from-zinc-900/60 via-zinc-900/80 to-zinc-900"></div>
+      <section className="relative overflow-hidden bg-[#0F172A] py-20 md:py-32">
+        <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1542838132-92c53300491e?auto=format&fit=crop&q=80&w=2000')] bg-cover bg-center opacity-30 mix-blend-overlay"></div>
+        <div className="absolute inset-0 bg-gradient-to-b from-[#0F172A]/60 via-[#0F172A]/80 to-[#0F172A]"></div>
         <div className="container mx-auto px-4 text-center relative z-10">
           <h1 className="text-4xl md:text-7xl font-bold mb-6 text-white">Our Story</h1>
           <p className="text-lg md:text-2xl text-zinc-300 max-w-3xl mx-auto leading-relaxed">
-            Bringing the authentic flavors of India to your kitchen since 2020. We are passionate about
-            delivering the finest, freshest spices directly from the heart of India.
+            Delivering the freshest organic produce and daily essentials to your doorstep since 2020.
+            We are passionate about connecting local farms to your kitchen.
           </p>
         </div>
       </section>
@@ -24,13 +24,13 @@ export function About() {
               <h2 className="text-3xl md:text-4xl font-bold mb-6">Our Story</h2>
               <div className="space-y-4 text-muted-foreground leading-relaxed">
                 <p>
-                  SpiceHaven was born from a simple yet powerful idea: everyone deserves access to
-                  authentic, high-quality spices that bring the true taste of India to their homes.
+                  GroceryHaven was born from a simple yet powerful idea: everyone deserves access to
+                  fresh, high-quality groceries that make healthy living easy and sustainable.
                 </p>
                 <p>
-                  We work directly with farmers and cooperatives across India, from the cardamom
-                  hills of Kerala to the saffron fields of Kashmir, ensuring fair prices for
-                  producers and uncompromising quality for our customers.
+                  We work directly with local farmers and sustainable producers, ensuring fair prices for
+                  producers and uncompromising freshness for our customers. From organic fruits to
+                  farm-fresh dairy, we bring the market to you.
                 </p>
                 <p>
                   Every spice we sell is carefully selected, tested for purity, and packaged with
@@ -41,8 +41,8 @@ export function About() {
             </div>
             <div className="relative">
               <img
-                src="https://images.unsplash.com/photo-1596040033229-a0b83e7f3513?w=800&q=80"
-                alt="Spices"
+                src="https://images.unsplash.com/photo-1542838132-92c53300491e?w=800&q=80"
+                alt="Groceries"
                 className="rounded-3xl shadow-2xl"
               />
             </div>
@@ -51,7 +51,7 @@ export function About() {
       </section>
 
       {/* Values */}
-      <section className="py-16 md:py-20 bg-muted/30">
+      <section className="py-16 md:py-20 bg-background">
         <div className="container mx-auto px-4">
           <h2 className="text-3xl md:text-4xl font-bold text-center mb-12">Our Values</h2>
           <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
@@ -59,10 +59,10 @@ export function About() {
               <div className="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-4">
                 <Award className="w-8 h-8 text-primary" />
               </div>
-              <h3 className="text-xl font-bold mb-3">Premium Quality</h3>
+              <h3 className="text-xl font-bold mb-3">Farm Fresh</h3>
               <p className="text-muted-foreground">
-                Only the finest spices make it to our collection. Every product is tested for
-                purity and authenticity.
+                We prioritize freshness above all else. Daily harvests from local farms
+                ensure you get the best quality produce every single order.
               </p>
             </div>
 

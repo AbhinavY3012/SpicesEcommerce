@@ -14,15 +14,15 @@ export function Header() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
 
   return (
-    <header className="sticky top-0 z-40 bg-card/95 backdrop-blur-md border-b border-border">
+    <header className="sticky top-0 z-40 bg-background/95 backdrop-blur-md border-b border-border border-t-2 border-t-primary">
       <div className="container mx-auto px-4">
         <div className="flex items-center justify-between h-16 md:h-20">
           {/* Logo */}
           <Link to="/" className="flex items-center space-x-2">
-            <Sparkles className="w-7 h-7 text-primary" />
+            <ShoppingBag className="w-7 h-7 text-primary" />
             <div>
-              <h1 className="text-xl md:text-2xl font-extrabold text-primary tracking-tight">SpiceHaven</h1>
-              <p className="text-[10px] uppercase font-bold text-muted-foreground tracking-widest hidden md:block">Pure • Authentic • Fresh</p>
+              <h1 className="text-xl md:text-2xl font-extrabold text-primary tracking-tight">GroceryHaven</h1>
+              <p className="text-[10px] uppercase font-bold text-muted-foreground tracking-widest hidden md:block">Fresh • Organic • Daily</p>
             </div>
           </Link>
 
@@ -44,13 +44,6 @@ export function Header() {
 
           {/* Actions */}
           <div className="flex items-center space-x-3 md:space-x-4">
-            <button
-              onClick={toggleTheme}
-              className="p-2 hover:bg-accent rounded-full transition-colors"
-              aria-label="Toggle theme"
-            >
-              {theme === 'light' ? <Moon className="w-5 h-5" /> : <Sun className="w-5 h-5" />}
-            </button>
 
             <Link to="/products" className="p-2 hover:bg-accent rounded-full transition-colors hidden md:block">
               <Search className="w-5 h-5" />
@@ -74,12 +67,6 @@ export function Header() {
               )}
             </Link>
 
-            <Link to={isAuthenticated ? '/profile' : '/login'} className="hidden md:flex items-center space-x-2 px-4 py-2 bg-primary text-primary-foreground rounded-full hover:opacity-90 transition-opacity">
-              <User className="w-4 h-4" />
-              <span className="text-sm font-medium">
-                {isAuthenticated ? user?.name : 'Login'}
-              </span>
-            </Link>
 
             <button
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}

@@ -7,8 +7,6 @@ import { Cart } from './pages/Cart';
 import { Checkout } from './pages/Checkout';
 import { Login } from './pages/Login';
 import { Signup } from './pages/Signup';
-import { Profile } from './pages/Profile';
-import { OrderHistory } from './pages/OrderHistory';
 import { Wishlist } from './pages/Wishlist';
 import { About } from './pages/About';
 import { Contact } from './pages/Contact';
@@ -26,13 +24,6 @@ export const router = createBrowserRouter([
       { path: 'wishlist', Component: Wishlist },
       { path: 'about', Component: About },
       { path: 'contact', Component: Contact },
-      {
-        path: 'profile',
-        Component: Profile,
-        children: [
-          { path: 'orders', Component: OrderHistory },
-        ],
-      },
     ],
   },
   { path: 'login', Component: Login },

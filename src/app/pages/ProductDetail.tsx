@@ -39,7 +39,7 @@ export function ProductDetail() {
 
   const handleBuyNow = () => {
     addToCart(product, quantity);
-    navigate('/cart');
+    navigate('/checkout');
   };
 
   return (
@@ -90,11 +90,10 @@ export function ProductDetail() {
                     {[...Array(5)].map((_, i) => (
                       <Star
                         key={i}
-                        className={`w-5 h-5 ${
-                          i < Math.floor(product.rating)
-                            ? 'fill-accent text-accent'
-                            : 'text-muted'
-                        }`}
+                        className={`w-5 h-5 ${i < Math.floor(product.rating)
+                          ? 'fill-accent text-accent'
+                          : 'text-muted'
+                          }`}
                       />
                     ))}
                   </div>
@@ -189,7 +188,7 @@ export function ProductDetail() {
               <button
                 onClick={handleBuyNow}
                 disabled={!product.inStock}
-                className="flex-1 py-4 bg-primary text-primary-foreground rounded-full hover:opacity-90 transition-opacity disabled:opacity-50 disabled:cursor-not-allowed font-semibold"
+                className="flex-1 py-4 bg-emerald-600 text-white rounded-lg hover:bg-emerald-700 transition-all shadow-lg shadow-emerald-600/20 disabled:opacity-50 disabled:cursor-not-allowed font-bold"
               >
                 Buy Now
               </button>
@@ -231,9 +230,8 @@ export function ProductDetail() {
                         {[...Array(5)].map((_, i) => (
                           <Star
                             key={i}
-                            className={`w-4 h-4 ${
-                              i < review.rating ? 'fill-accent text-accent' : 'text-muted'
-                            }`}
+                            className={`w-4 h-4 ${i < review.rating ? 'fill-accent text-accent' : 'text-muted'
+                              }`}
                           />
                         ))}
                       </div>
